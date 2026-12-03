@@ -87,7 +87,13 @@ h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent
 .contact h2::after{margin-left:auto;margin-right:auto}
 .contact p{color:var(--muted);max-width:520px;margin:14px auto 22px}
 footer{padding:26px 0 34px;text-align:center;color:var(--muted);font-size:.88rem}
-div.table{overflow-x:auto}
+.stores{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.store{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;transition:transform .2s,border-color .2s}
+.store:hover{transform:translateY(-3px);border-color:var(--accent)}
+.store b{font-size:1.02rem}
+.store small{color:var(--muted);font-size:.85rem}
+.store em{font-style:normal;color:var(--accent-ink);font-size:.82rem;font-weight:600;margin-top:6px;word-break:break-all}
+.store span.go{color:var(--accent-ink);font-weight:700;font-size:.88rem;margin-top:8px}
 @media (max-width:560px){nav a{margin-left:12px}.hero{padding-top:32px}}
 </style>
 </head>
@@ -95,7 +101,7 @@ div.table{overflow-x:auto}
 <div class="wrap">
   <header class="nav">
     <a class="logo" href="#top">YUNUS<span>.</span>MULANI</a>
-    <nav><a href="#themes">Themes</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#themes">Themes</a><a href="#stores">Live stores</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   </header>
 
   <main id="top">
@@ -150,6 +156,23 @@ div.table{overflow-x:auto}
             <a class="link" href="https://themes.shopify.com/themes/coco/presets/coco" target="_blank" rel="noopener">View on Theme Store &rarr;</a>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section id="stores">
+      <h2>Live stores</h2>
+      <p class="sub">A selection of live Shopify stores I’ve worked on, across fashion, food and drink, sportswear and more. Tap any card to visit the store.</p>
+      <div class="stores">
+        <a class="store" href="https://kellyfelder.us/" target="_blank" rel="noopener"><b>Kelly Felder</b><small>Elegant women’s fashion &amp; occasion wear</small><em>kellyfelder.us</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="http://ambiso.com.br/" target="_blank" rel="noopener"><b>AMBISO</b><small>Original statement T-shirts</small><em>ambiso.com.br</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://ay-line.com/" target="_blank" rel="noopener"><b>AY-Line</b><small>Anime streetwear</small><em>ay-line.com</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://pookieee.com/" target="_blank" rel="noopener"><b>Pookieee</b><small>Fashion, sarees, home décor &amp; accessories</small><em>pookieee.com</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://kokon.com.co/" target="_blank" rel="noopener"><b>Kokon</b><small>Online store</small><em>kokon.com.co</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://gypsysoulscoffee.com/" target="_blank" rel="noopener"><b>Gypsy Souls Coffee</b><small>Premium roasted coffee beans &amp; grinds</small><em>gypsysoulscoffee.com</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://kalanjali.com/" target="_blank" rel="noopener"><b>Kalanjali</b><small>Traditional sarees</small><em>kalanjali.com</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://nootzsmoothies.co.uk/" target="_blank" rel="noopener"><b>Nootz Smoothies</b><small>Smoothies, UK</small><em>nootzsmoothies.co.uk</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://hardnheavy.style/" target="_blank" rel="noopener"><b>Hard’N’Heavy</b><small>Gothic, rock &amp; alternative fashion</small><em>hardnheavy.style</em><span class="go">Visit store &rarr;</span></a>
+        <a class="store" href="https://sportify.pro/" target="_blank" rel="noopener"><b>Sportify</b><small>Sportswear that defines you</small><em>sportify.pro</em><span class="go">Visit store &rarr;</span></a>
       </div>
     </section>
 
